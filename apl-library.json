@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_needs",
+  "package": "sphinx-needs",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_needs للغة APL",
+  "description": "مكتبة sphinx_needs للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_needs.",
+  "entry": "sphinx_needs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-needs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_needs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_needs"
+}
